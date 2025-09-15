@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import img from '../assets/heart.png';
+import img from '../src/assets/heart.png';
 import { Link } from 'react-router-dom';
 
 const Navbar = () => {

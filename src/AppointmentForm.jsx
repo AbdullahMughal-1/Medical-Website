@@ -1,5 +1,5 @@
 import React from 'react';
-import imgs from '../assets/images.jpg';
+import imgs from './assets/images.jpg';
 
 const AppointmentForm = () => {
     return (

@@ -1,6 +1,6 @@
 import React from 'react';
-import img from '../assets/video1.png';
-import img2 from '../assets/video2.png';
+import img from './assets/video1.png';
+import img2 from './assets/video2.png';
 
 const Online = () => {
   return (

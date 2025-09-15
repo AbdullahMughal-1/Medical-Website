@@ -1,5 +1,5 @@
 import React from 'react';
-import callImage from '../assets/About/call.png';
+import callImage from './call.png';
 
 const OnlineConsultation = () => {
     return (

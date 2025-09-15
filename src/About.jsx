@@ -1,5 +1,5 @@
 import React from 'react'
-import doctorImage from '../assets/doctor.jpg'
+
 
 const About = () => {
     return (
@@ -19,7 +19,7 @@ const About = () => {
             </div>
 
             <div className='space-y-5'>
-                <img src={doctorImage} alt="Doctor" className="w-80 rounded-xl" />
+
                 <p className='bg-none border-2 text-blue-500 border-blue-500 rounded-full text-center w-28'>About Me</p>
                 <h1 className='text-4xl font-semibold'>
                     My Journey in Medicine

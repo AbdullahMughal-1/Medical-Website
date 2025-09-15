@@ -1,5 +1,5 @@
 import React from 'react';
-import aboutimg from '../assets/About/aboutimg.jpg';
+import aboutimg from './aboutimg.jpg';
 
 const AboutUs1 = () => {
     return (

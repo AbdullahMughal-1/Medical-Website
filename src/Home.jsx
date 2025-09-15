@@ -1,5 +1,5 @@
 import React from 'react';
-import doctorImage from '../assets/imgs.png';
+import doctorImage from './assets/imgs.png';
 
 const Home = () => {
   return (
